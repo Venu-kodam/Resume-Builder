@@ -8,11 +8,13 @@ from openai import OpenAI
 import os
 import json
 import re
+
 app = FastAPI()
 
 origins = [
     "http://localhost:3000",  # Next.js dev server
     # add your deployed frontend URL here if needed
+    "https://resume-builder-frontend-kr83.onrender.com"
 ]
 
 # Enable CORS
@@ -75,7 +77,6 @@ def delete_resume(resume_id: str):
     return {"message": "Resume deleted successfully"}
 
 # Analyze resume using OpenAI
-import re
 
 @app.post("/resumes/{resume_id}/analyze", response_model=ResumeOut)
 def analyze_resume(resume_id: str):
