@@ -13,8 +13,9 @@ app = FastAPI()
 
 origins = [
     "http://localhost:3000",  # Next.js dev server
+    "http://127.0.0.1:3000",
     # add your deployed frontend URL here if needed
-    "https://resume-builder-frontend-kr83.onrender.com"
+    "https://resume-builder-frontend-flame.vercel.app"
 ]
 
 # Enable CORS
