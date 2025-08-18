@@ -56,4 +56,4 @@ Runs at: http://localhost:8000
 
 ### Live Demo
 
-Check out the live demo here: [demo](https://resume-builder-frontend-kr83.onrender.com)
+Check out the live demo here: [demo](https://resume-builder-frontend-flame.vercel.app/)

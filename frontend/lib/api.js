@@ -1,5 +1,5 @@
 // lib/api.js
-const API_URL = process.env.NEXT_PUBLIC_API_BASE || "http://localhost:8000";
+const API_URL = process.env.NEXT_PUBLIC_API_BASE;
 
 export async function createResume(data) {
   const res = await fetch(`${API_URL}/resumes`, {

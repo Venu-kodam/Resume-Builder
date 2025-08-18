@@ -12,6 +12,7 @@ import re
 app = FastAPI()
 
 origins = [
+    "http://localhost:3000",  # Next.js dev server
     # add your deployed frontend URL here if needed
     "https://resume-builder-frontend-kr83.onrender.com"
 ]
